@@ -1,0 +1,36 @@
+html {
+  scroll-behavior: smooth;
+}
+.property-card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.property-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+.viewer-container {
+  aspect-ratio: 4 / 3;
+  min-height: 320px;
+  background: #eef2ff;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.15);
+}
+/* styles.css */
+.viewer-container {
+  aspect-ratio: 4 / 3;
+  min-height: 320px;
+  background: #eef2ff;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.15);
+}
+
+#carousel-3d {
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+#carousel-3d > div {
+  scroll-snap-align: center;
+}
