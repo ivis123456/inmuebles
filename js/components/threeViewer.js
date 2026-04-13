@@ -1,6 +1,4 @@
-// js/components/threeViewer.js
 export async function initThreeViewer() {
-  // Importar dinámicamente Three.js desde CDN
   const THREE = await import('https://unpkg.com/three@0.128.0/build/three.module.js');
   const { OrbitControls } = await import('https://unpkg.com/three@0.128.0/examples/jsm/controls/OrbitControls.js');
 

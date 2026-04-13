@@ -9,12 +9,10 @@ export function renderHeader(containerId) {
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between h-20">
           <div class="flex items-center gap-3 cursor-pointer" data-scroll="inicio">
-            <div class="flex items-center justify-center w-12 h-12 bg-[#F0C704] rounded-lg">
-              <i data-lucide="building2" class="w-7 h-7 text-gray-900"></i>
-            </div>
+            <img src="http://inmueblesestrategicos.com/assets/images/LogoSplash-original.png" alt="Inmuebles Estratégicos" class="w-12 h-12 object-contain">
             <div>
-              <span class="text-xl font-bold text-gray-900">INMO<span class="text-[#F0C704]">PRIME</span></span>
-              <p class="text-xs text-gray-600">Tu hogar ideal te espera</p>
+              <span class="text-xl font-bold text-gray-900">INMUEBLES <span class="text-[#F0C704]">ESTRATÉGICOS</span></span>
+              <p class="text-xs text-gray-600">Consultores inmobiliarios</p>
             </div>
           </div>
           <nav class="hidden md:flex items-center gap-2">
@@ -28,7 +26,7 @@ export function renderHeader(containerId) {
           <div class="hidden md:flex items-center gap-3">
             <button class="flex items-center gap-2 px-4 py-2 border border-gray-300 rounded-lg hover:border-[#F0C704] transition">
               <i data-lucide="phone" class="w-4 h-4"></i>
-              <span>+52 55 1234 5678</span>
+              <span>(477) 779 4526</span>
             </button>
           </div>
           <button id="mobile-menu-btn" class="md:hidden p-2 hover:bg-gray-100 rounded-lg">
@@ -44,7 +42,7 @@ export function renderHeader(containerId) {
           <button data-scroll="contacto" class="text-left px-3 py-2 hover:bg-gray-100 rounded">Contacto</button>
           <hr class="my-2">
           <button class="bg-[#F0C704] text-gray-900 py-2 rounded-lg font-semibold flex items-center justify-center gap-2">
-            <i data-lucide="phone" class="w-4 h-4"></i> Llamar ahora
+            <i data-lucide="phone"></i> (477) 779 4526
           </button>
         </div>
       </div>

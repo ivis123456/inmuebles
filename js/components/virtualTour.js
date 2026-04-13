@@ -1,13 +1,10 @@
-// js/components/virtualTour.js
 export function renderVirtualTour(containerId, embedProps = []) {
   const container = document.getElementById(containerId);
   if (!container) return;
 
-  // Filtrar propiedades que tienen tour virtual
   const virtualProps = embedProps.filter(prop => prop.hasVirtualTour && prop.embedUrl);
 
   if (virtualProps.length === 0) {
-    // Si no hay embeds, mostrar el visor Three.js por defecto
     container.innerHTML = `
       <section id="tour-virtual" class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
@@ -30,28 +27,14 @@ export function renderVirtualTour(containerId, embedProps = []) {
         </div>
       </section>
     `;
-    // Inicializar Three.js
     import('./threeViewer.js').then(module => module.initThreeViewer());
     return;
   }
 
-  // Construir la cuadrícula de embeds
   const embedGrid = virtualProps.map(prop => `
     <div class="bg-white rounded-2xl shadow-lg overflow-hidden transition-transform hover:scale-105">
-      <div class="relative" style="padding-bottom: 56.25%; height: 0;">
-        <iframe 
-          src="${prop.embedUrl}" 
-          frameborder="0" 
-          allowfullscreen 
-          mozallowfullscreen="true" 
-          webkitallowfullscreen="true" 
-          allow="autoplay; fullscreen; xr-spatial-tracking" 
-          xr-spatial-tracking 
-          execution-while-out-of-viewport 
-          execution-while-not-rendered 
-          web-share 
-          style="position: absolute; top:0; left:0; width:100%; height:100%; border: none;">
-        </iframe>
+      <div class="embed-container">
+        <iframe src="${prop.embedUrl}" frameborder="0" allowfullscreen></iframe>
       </div>
       <div class="p-4">
         <h3 class="text-xl font-semibold text-gray-900 mb-1">${prop.title}</h3>
@@ -76,7 +59,7 @@ export function renderVirtualTour(containerId, embedProps = []) {
           ${embedGrid}
         </div>
         <div class="mt-8 p-4 bg-green-50 border border-green-200 rounded-lg text-center max-w-3xl mx-auto">
-          <p class="text-sm text-green-800"><strong>💡 Consejo:</strong> Arrastra el modelo con el mouse, usa los controles de zoom para ver acabados. Los recorridos 3D aumentan un 40% las visitas físicas.</p>
+          <p class="text-sm text-green-800"><strong>💡 Consejo:</strong> Arrastra el modelo con el mouse, usa los controles de zoom para ver acabados.</p>
         </div>
       </div>
     </section>

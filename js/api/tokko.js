@@ -1,6 +1,5 @@
-// js/api/tokko.js
 export const propertiesData = [
-  // ========== PROPIEDADES CON EMBED 3D (existentes) ==========
+  // Propiedades con embed 3D (ids 1-7)
   {
     id: 1,
     title: 'Local Comercial Malecon del Rio',
@@ -13,7 +12,7 @@ export const propertiesData = [
     cover_image: 'https://images.unsplash.com/photo-1506521781263-d8422e82f27a?w=500',
     has_virtual_tour: true,
     embedUrl: 'https://sketchfab.com/models/2876262623e04006886326da914af6db/embed',
-    description: 'CABECERA DE MANZANA. UBICADO EN ESQUINA. 7 CAJONES DE ESTACIONAMIENTO. 2 MEDIOS BAÑOS. PRIVADO CON MEDIO BAÑO. ÁREA DE ALMACÉN. SOBRE AVENIDA, CON PRINCIPALES VÍAS DE ACCESO RÁPIDAS.'
+    description: 'CABECERA DE MANZANA. UBICADO EN ESQUINA. 7 CAJONES DE ESTACIONAMIENTO. 2 MEDIOS BAÑOS. PRIVADO CON MEDIO BAÑO. ÁREA DE ALMACÉN.'
   },
   {
     id: 2,
@@ -99,8 +98,7 @@ export const propertiesData = [
     embedUrl: 'https://sketchfab.com/models/a503b594d977429295de3c939795551c/embed',
     description: 'MODERNA CASA CON ACABADOS DE LUJO, SALA-COMEDOR, COCINA INTEGRAL, 3 RECÁMARAS (UNA MASTER CON VESTIDOR), 2.5 BAÑOS, JARDÍN PRIVADO, COCHERA PARA 2 AUTOS. AMENIDADES: ALBERCA, GIMNASIO, ÁREAS INFANTILES.'
   },
-
-  // ========== NUEVAS PROPIEDADES AGREGADAS ==========
+  // Propiedades de venta con imágenes oficiales
   {
     id: 8,
     title: 'Porta Fontana',
@@ -110,10 +108,10 @@ export const propertiesData = [
     bathrooms: 3,
     area: 400,
     operation_type: 'Venta',
-    cover_image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500',
+    cover_image: 'https://static.tokkobroker.com/pictures/7870935_2715926086446865300099667321921243082973401495818510206519652986443251653178.jpg',
     has_virtual_tour: false,
     embedUrl: null,
-    description: 'Casa en venta en Porta Fontana. Terreno de 473 m², construcción de 400 m². 4 recámaras, 3 baños, 2 estacionamientos, 2 pisos. A estrenar. Ideal para familia.'
+    description: 'Casa en venta en Porta Fontana. Terreno de 473 m², construcción de 400 m². 4 recámaras, 3 baños, 2 estacionamientos, 2 pisos. A estrenar.'
   },
   {
     id: 9,
@@ -121,13 +119,13 @@ export const propertiesData = [
     location: 'Residencial El Molino, León, Gto.',
     price: 6200000,
     bedrooms: 3,
-    bathrooms: 3.5, // 3 baños + 1 medio
+    bathrooms: 3.5,
     area: 247,
     operation_type: 'Venta',
-    cover_image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=500',
+    cover_image: 'https://static.tokkobroker.com/pictures/7760691_68497287299139912455636112537452866270765030032478454260712419998094433309142.jpg',
     has_virtual_tour: false,
     embedUrl: null,
-    description: 'Casa en venta en Residencial El Molino. 3 recámaras, 3 baños completos + 1 medio, 2 estacionamientos, 2 pisos, a estrenar. Superficie cubierta 247 m².'
+    description: 'Casa en venta en Residencial El Molino. 3 recámaras, 3 baños completos + 1 medio, 2 estacionamientos, 2 pisos, a estrenar.'
   },
   {
     id: 10,
@@ -141,7 +139,7 @@ export const propertiesData = [
     cover_image: 'https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=500',
     has_virtual_tour: false,
     embedUrl: null,
-    description: 'Casa de lujo en Balcones del Campestre. Amplios espacios, acabados de calidad, excelente ubicación.'
+    description: 'Casa de lujo en Balcones del Campestre. Amplios espacios, acabados de calidad.'
   },
   {
     id: 11,
@@ -152,7 +150,7 @@ export const propertiesData = [
     bathrooms: 2,
     area: 200,
     operation_type: 'Venta',
-    cover_image: 'https://images.unsplash.com/photo-1568605114967-8130f3a3699a?w=500',
+    cover_image: 'https://static.tokkobroker.com/pictures/7873548_98491390359468888592059750654118256016885814755518563071451218854651978615827.jpg',
     has_virtual_tour: false,
     embedUrl: null,
     description: 'Casa en venta en Panorama. Ideal para familia, cerca de vías principales.'
@@ -166,10 +164,10 @@ export const propertiesData = [
     bathrooms: 2,
     area: 200,
     operation_type: 'Venta',
-    cover_image: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=500',
+    cover_image: 'https://static.tokkobroker.com/pictures/7783599_78261153458300324736273401513740042062250621603411644574156040499541015183259.jpg',
     has_virtual_tour: false,
     embedUrl: null,
-    description: 'Casa en venta en Barranca del Refugio. Buena plusvalía, cerca de escuelas y comercios.'
+    description: 'Casa en venta en Barranca del Refugio. Buena plusvalía.'
   },
   {
     id: 13,
@@ -183,7 +181,7 @@ export const propertiesData = [
     cover_image: 'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=500',
     has_virtual_tour: false,
     embedUrl: null,
-    description: 'Casa en venta en Jardines de Santa Fe. Zona tranquila, fácil acceso.'
+    description: 'Casa en venta en Jardines de Santa Fe. Zona tranquila.'
   },
   {
     id: 14,
@@ -194,7 +192,7 @@ export const propertiesData = [
     bathrooms: 3,
     area: 260,
     operation_type: 'Venta',
-    cover_image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=500',
+    cover_image: 'https://static.tokkobroker.com/pictures/7889472_58438854576800379872700482041812259865851258953256083570528068790927653022653.jpg',
     has_virtual_tour: false,
     embedUrl: null,
     description: 'Casa en venta en Lomas del Molino IV. 4 recámaras, 3 baños, construcción de 260 m².'
@@ -208,7 +206,7 @@ export const propertiesData = [
     bathrooms: 3,
     area: 300,
     operation_type: 'Venta',
-    cover_image: 'https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=500',
+    cover_image: 'https://static.tokkobroker.com/pictures/7516292715800393832913914950783659303112064099563081810188287170757323359853.jpg',
     has_virtual_tour: false,
     embedUrl: null,
     description: 'Casa en venta en Cortijos de la Gloria. Exclusiva, amplios espacios y jardines.'
@@ -225,7 +223,7 @@ export const propertiesData = [
     cover_image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=500',
     has_virtual_tour: false,
     embedUrl: null,
-    description: 'Casa en venta en Cañada del Refugio Norte. 4 recámaras, 3 baños, 289 m² construidos.'
+    description: 'Casa en venta en Cañada del Refugio Norte. 4 recámaras, 3 baños.'
   },
   {
     id: 17,
@@ -239,7 +237,7 @@ export const propertiesData = [
     cover_image: 'https://images.unsplash.com/photo-1568605114967-8130f3a3699a?w=500',
     has_virtual_tour: false,
     embedUrl: null,
-    description: 'Casa en venta en El Mayorazgo Residencial. 3 recámaras, 2 baños, 165 m² construidos.'
+    description: 'Casa en venta en El Mayorazgo Residencial. 3 recámaras, 2 baños.'
   },
   {
     id: 18,
@@ -250,10 +248,53 @@ export const propertiesData = [
     bathrooms: 2,
     area: 276,
     operation_type: 'Venta',
-    cover_image: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=500',
+    cover_image: 'https://static.tokkobroker.com/pictures/106848224377211220209226788488731530679035878549571622273840986539911171698437.jpg',
     has_virtual_tour: false,
     embedUrl: null,
-    description: 'Casa en venta en El Molino Residencial. 3 recámaras, 2 baños, 276 m² construidos.'
+    description: 'Casa en venta en El Molino Residencial. 3 recámaras, 2 baños.'
+  },
+  // Nuevos locales comerciales con imágenes oficiales
+  {
+    id: 19,
+    title: 'Bodega en Venta San Francisco del Rincón',
+    location: 'San Francisco del Rincón, Guanajuato',
+    price: 56000000,
+    bedrooms: 0,
+    bathrooms: 0,
+    area: 4180,
+    operation_type: 'Venta',
+    cover_image: 'https://static.tokkobroker.com/pictures/94137612712570592392840121364348542029403974463369906328286435966300600916192.jpg',
+    has_virtual_tour: false,
+    embedUrl: null,
+    description: 'Bodega industrial de 4180 m², excelente ubicación para distribución.'
+  },
+  {
+    id: 20,
+    title: 'Bodega en Venta Santa Ana del Conde',
+    location: 'Granja Santa Ana del Conde, León, Gto.',
+    price: 8794980,
+    bedrooms: 0,
+    bathrooms: 0,
+    area: 1706,
+    operation_type: 'Venta',
+    cover_image: 'https://static.tokkobroker.com/pictures/10358468676001252195547697033287240309596787381418098274775981721554621463741.jpg',
+    has_virtual_tour: false,
+    embedUrl: null,
+    description: 'Bodega de 1706 m², ideal para almacén o logística.'
+  },
+  {
+    id: 21,
+    title: 'Bodega en Venta Torres Landa',
+    location: 'Los Fresnos, León, Gto.',
+    price: 0,
+    bedrooms: 0,
+    bathrooms: 0,
+    area: 860.2,
+    operation_type: 'Venta',
+    cover_image: 'https://static.tokkobroker.com/pictures/64426057804678746054333080055143350468409638409417427798234706130984330357109.jpg',
+    has_virtual_tour: false,
+    embedUrl: null,
+    description: 'Bodega en Torres Landa, 860.20 m², frente a vía principal. Precio bajo consulta.'
   }
 ];
 

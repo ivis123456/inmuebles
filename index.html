@@ -106,10 +106,39 @@
   <div id="header"></div>
   <main>
     <div id="hero"></div>
+
+    <!-- Sección Sobre Nosotros -->
+    <section id="nosotros" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <div class="inline-flex items-center gap-2 bg-[#F0C704]/20 rounded-full px-4 py-2 mb-4">
+            <i data-lucide="users" class="w-4 h-4"></i>
+            <span class="text-sm font-semibold">Quiénes Somos</span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-bold mb-4">Consultores Inmobiliarios</h2>
+          <p class="text-lg text-gray-600 max-w-3xl mx-auto">ESPECIALIZADOS EN LA COMERCIALIZACIÓN INTEGRAL DE BIENES RAÍCES COMERCIALES.</p>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+          <div>
+            <p class="text-gray-700 mb-4">Asesoramos profesionalmente en materia Inmobiliaria a todas aquellas empresas que quieran aperturar una Franquicia, Sucursal, Cadena o Negocio en el bajío y las principales ciudades del país colocándolas en un <strong>Inmueble Estratégico</strong>.</p>
+            <ul class="space-y-3 text-gray-700">
+              <li class="flex items-start gap-2"><i data-lucide="check-circle" class="w-5 h-5 text-[#F0C704] mt-0.5"></i><span>Nuestra Experiencia en el acompañamiento de expansión con marcas nacionales e internacionales.</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check-circle" class="w-5 h-5 text-[#F0C704] mt-0.5"></i><span>Nuestro Equipo de trabajo determina las posibles ubicaciones que potencializarán las posibilidades de éxito.</span></li>
+              <li class="flex items-start gap-2"><i data-lucide="check-circle" class="w-5 h-5 text-[#F0C704] mt-0.5"></i><span>Pertenecemos a las tres únicas Asociaciones inmobiliarias de León. Gracias a eso podemos ofrecer un amplio abanico de inmuebles.</span></li>
+            </ul>
+          </div>
+          <div class="bg-gray-100 p-6 rounded-2xl">
+            <i data-lucide="building2" class="w-16 h-16 text-[#F0C704] mx-auto mb-4"></i>
+            <p class="text-center text-gray-600 italic">"Tu éxito empieza con una ubicación estratégica"</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <div id="services"></div>
     <div id="property-catalog"></div>
-    
-    <!-- Sección 360° con embeds incrustados directamente en HTML (5 modelos) -->
+
+    <!-- Sección 360° (embeds) -->
     <section id="tour-virtual" class="py-20 bg-gradient-to-b from-gray-50 to-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-12">
@@ -120,71 +149,31 @@
           <h2 class="text-3xl sm:text-4xl font-bold mb-4">Explora Nuestras Propiedades en 3D</h2>
           <p class="text-lg text-gray-600 max-w-2xl mx-auto">Sumérgete en cada espacio con modelos 3D realistas. Gira, acerca y descubre cada detalle.</p>
         </div>
-
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          <!-- 1. Local Comercial Malecon del Rio -->
+          <!-- 5 modelos 3D -->
           <div class="bg-white rounded-2xl shadow-lg overflow-hidden transition-transform hover:scale-105">
-            <div class="embed-container">
-              <iframe title="Malecon Del Rio" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/2876262623e04006886326da914af6db/embed"></iframe>
-            </div>
-            <div class="p-4">
-              <h3 class="text-xl font-semibold text-gray-900 mb-1">Local Comercial Malecon del Rio</h3>
-              <p class="text-gray-600 text-sm">Sobre Blvd. Mariano Escobedo y Blvd. Juan José Torres Landa, León, Gto.</p>
-              <p class="text-gray-500 text-xs mt-2">Haz clic y arrastra para explorar 360°</p>
-            </div>
+            <div class="embed-container"><iframe title="Malecon Del Rio" frameborder="0" allowfullscreen src="https://sketchfab.com/models/2876262623e04006886326da914af6db/embed"></iframe></div>
+            <div class="p-4"><h3 class="text-xl font-semibold">Local Comercial Malecon del Rio</h3><p class="text-gray-600 text-sm">León, Gto.</p></div>
           </div>
-
-          <!-- 2. Casa en Renta Punta del Este -->
           <div class="bg-white rounded-2xl shadow-lg overflow-hidden transition-transform hover:scale-105">
-            <div class="embed-container">
-              <iframe title="Molino 2" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/7a87e3ff0e824891820451e5d0538bd0/embed"></iframe>
-            </div>
-            <div class="p-4">
-              <h3 class="text-xl font-semibold text-gray-900 mb-1">Casa en Renta Punta del Este</h3>
-              <p class="text-gray-600 text-sm">Punta del Este, León, Gto.</p>
-              <p class="text-gray-500 text-xs mt-2">Haz clic y arrastra para explorar 360°</p>
-            </div>
+            <div class="embed-container"><iframe title="Molino 2" frameborder="0" allowfullscreen src="https://sketchfab.com/models/7a87e3ff0e824891820451e5d0538bd0/embed"></iframe></div>
+            <div class="p-4"><h3 class="text-xl font-semibold">Casa Punta del Este</h3><p class="text-gray-600 text-sm">León, Gto.</p></div>
           </div>
-
-          <!-- 3. Casa en Renta Hacienda Valbuena -->
           <div class="bg-white rounded-2xl shadow-lg overflow-hidden transition-transform hover:scale-105">
-            <div class="embed-container">
-              <iframe title="J11 El Molino residencial" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/9ad208ccccb4414cb12ea070954bbea4/embed"></iframe>
-            </div>
-            <div class="p-4">
-              <h3 class="text-xl font-semibold text-gray-900 mb-1">Casa en Renta Hacienda Valbuena</h3>
-              <p class="text-gray-600 text-sm">Hacienda Valbuena, León, Gto.</p>
-              <p class="text-gray-500 text-xs mt-2">Haz clic y arrastra para explorar 360°</p>
-            </div>
+            <div class="embed-container"><iframe title="J11 El Molino" frameborder="0" allowfullscreen src="https://sketchfab.com/models/9ad208ccccb4414cb12ea070954bbea4/embed"></iframe></div>
+            <div class="p-4"><h3 class="text-xl font-semibold">Casa Hacienda Valbuena</h3><p class="text-gray-600 text-sm">León, Gto.</p></div>
           </div>
-
-          <!-- 4. Casa Molino 3 -->
           <div class="bg-white rounded-2xl shadow-lg overflow-hidden transition-transform hover:scale-105">
-            <div class="embed-container">
-              <iframe title="Molino 3" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/6380171a1b634a4dbadea567fede027b/embed"></iframe>
-            </div>
-            <div class="p-4">
-              <h3 class="text-xl font-semibold text-gray-900 mb-1">Casa Molino 3</h3>
-              <p class="text-gray-600 text-sm">Residencial Molino, León, Gto.</p>
-              <p class="text-gray-500 text-xs mt-2">Haz clic y arrastra para explorar 360°</p>
-            </div>
+            <div class="embed-container"><iframe title="Molino 3" frameborder="0" allowfullscreen src="https://sketchfab.com/models/6380171a1b634a4dbadea567fede027b/embed"></iframe></div>
+            <div class="p-4"><h3 class="text-xl font-semibold">Casa Molino 3</h3><p class="text-gray-600 text-sm">León, Gto.</p></div>
           </div>
-
-          <!-- 5. modelo_optimizado (NUEVO) -->
           <div class="bg-white rounded-2xl shadow-lg overflow-hidden transition-transform hover:scale-105">
-            <div class="embed-container">
-              <iframe title="modelo_optimizado" frameborder="0" allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" allow="autoplay; fullscreen; xr-spatial-tracking" xr-spatial-tracking execution-while-out-of-viewport execution-while-not-rendered web-share src="https://sketchfab.com/models/a503b594d977429295de3c939795551c/embed"></iframe>
-            </div>
-            <div class="p-4">
-              <h3 class="text-xl font-semibold text-gray-900 mb-1">Casa Modelo Optimizado</h3>
-              <p class="text-gray-600 text-sm">Zona Residencial, León, Gto.</p>
-              <p class="text-gray-500 text-xs mt-2">Haz clic y arrastra para explorar 360°</p>
-            </div>
+            <div class="embed-container"><iframe title="modelo_optimizado" frameborder="0" allowfullscreen src="https://sketchfab.com/models/a503b594d977429295de3c939795551c/embed"></iframe></div>
+            <div class="p-4"><h3 class="text-xl font-semibold">Casa Modelo Optimizado</h3><p class="text-gray-600 text-sm">León, Gto.</p></div>
           </div>
         </div>
-
         <div class="mt-8 p-4 bg-green-50 border border-green-200 rounded-lg text-center max-w-3xl mx-auto">
-          <p class="text-sm text-green-800"><strong>💡 Consejo:</strong> Arrastra el modelo con el mouse, usa los controles de zoom para ver acabados. Los recorridos 3D aumentan un 40% las visitas físicas.</p>
+          <p class="text-sm text-green-800"><strong>💡 Consejo:</strong> Arrastra el modelo con el mouse, usa los controles de zoom para ver acabados.</p>
         </div>
       </div>
     </section>
@@ -196,25 +185,14 @@
 
   <!-- Modales -->
   <div id="modal3d" class="modal">
-    <div class="modal-content" style="max-width: 1000px;">
-      <span class="modal-close">&times;</span>
-      <div id="modal-iframe-container" style="width:100%; height:70vh; min-height: 400px;"></div>
-    </div>
+    <div class="modal-content" style="max-width: 1000px;"><span class="modal-close">&times;</span><div id="modal-iframe-container" style="width:100%; height:70vh; min-height: 400px;"></div></div>
   </div>
   <div id="modal-detail" class="modal">
-    <div class="modal-content" style="max-width: 800px;">
-      <span class="modal-close detail-close">&times;</span>
-      <div id="detail-content" class="p-6"></div>
-    </div>
+    <div class="modal-content" style="max-width: 800px;"><span class="modal-close detail-close">&times;</span><div id="detail-content" class="p-6"></div></div>
   </div>
 
-  <!-- Botón flotante de WhatsApp -->
-  <a href="https://wa.me/5214778165652?text=Hola!%20Busco%20informacion%20sobre%20una%20propiedad" 
-     target="_blank" 
-     class="whatsapp-float"
-     rel="noopener noreferrer">
-    <i data-lucide="message-circle"></i>
-  </a>
+  <!-- Botón flotante WhatsApp con nuevo número -->
+  <a href="https://wa.me/5214777794526?text=Hola!%20Busco%20informacion%20sobre%20una%20propiedad" target="_blank" class="whatsapp-float" rel="noopener noreferrer"><i data-lucide="message-circle"></i></a>
 
   <script type="module" src="js/main.js"></script>
 </body>
